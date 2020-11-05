@@ -5,18 +5,18 @@ The Application must take proxy log files as input and must make sense of the da
 
 ## Input Format
 The input file consists of space separated unlabeled data in tabular form where the columns correspond to 
-1. Timestamp:
-2. Hierarchy Elapsed Time (ms):
-3. Client Address:
-4. Log Tag & HTTP Code:
-5. Size (byte): 
-6. Method Requested:
-7. URL:
-8. User-ID:
-9. data and hostname:
-10. Content type:
+1. Timestamp: The time when the request is completed (socket closed). The format is "Unix time" (seconds since Jan 1, 1970) with millisecond resolution.
+2. Elapsed Time (ms): The elapsed time of the request, in milliseconds. This is the time between the accept() and close() of the client socket.
+3. Client: The IP address of the connecting client
+4. Log Tag & HTTP Code: how the request was treated locally (denied, miss, etc.). The HTTP reply code taken from the first line of the HTTP reply header.
+5. Size (byte): For TCP requests, the amount of data written to the client. For UDP requests, the size of the request
+6. Method : The HTTP request method (GET, POST, etc), or ICP_QUERY for ICP requests.
+7. URL: The requested URL.
+8. User-ID: -
+9. Hierarchy & hostname: A description of how and where the requested object was fetched. Hostname of the machine where we got the object.
+10. Content type: Content-type of the Object (from the HTTP reply header).
 
-in the given order.
+in the given order. Check [this](http://www.cs.ovgu.de/~elkner/proxy/Squid/accesslog.shtml) for more details.
 
 ## Coding Standards
 1. It is very important for that the code follows a consistent formatting throughout as inconsistency causes confusion among team-mate, hence code must follow the pep8 code formatting. You can Use the [black](https://pypi.org/project/flake8-black/) formatter for easier formatting.
