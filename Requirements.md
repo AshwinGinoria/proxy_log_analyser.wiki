@@ -1,4 +1,3 @@
-Welcome to the proxy_log_analyser wiki!
 Following are the requirements: 
 1. Number of times a website is visited 
 2. Most frequently visited website/IP address.
