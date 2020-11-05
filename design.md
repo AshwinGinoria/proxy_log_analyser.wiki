@@ -25,6 +25,8 @@ in the given order. Check [this](http://www.cs.ovgu.de/~elkner/proxy/Squid/acces
  * Variable Names should be in camelCase.
  * Classes and functions should be in PascalCase. 
  * All function Names should begin with a verb.
+3. Whenever Printing on the console use tags like info, log, error, warning, etc. for eg. when printing data loaded successfully use 
+`print("[LOG] Data Loaded Successfully in DataFrame")`. This makes debuging alot easier.
 
 ## Technologies to be used
 
