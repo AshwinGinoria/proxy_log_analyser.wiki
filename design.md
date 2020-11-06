@@ -26,8 +26,17 @@ in the given order. Check [this](http://www.cs.ovgu.de/~elkner/proxy/Squid/acces
  * Classes and functions should be in PascalCase. 
  * All function Names should begin with a verb.
 3. Whenever Printing on the console use tags like info, log, error, warning, etc. for eg. when printing data loaded successfully use 
-`print("[LOG] Data Loaded Successfully in DataFrame")`. This makes debuging alot easier.
+`print("[LOG] Data Loaded Successfully in Dataframe")`. This makes debugging much easier.
 
 ## Technologies to be used
+The Language of the project must be python3.
+
+### Python Libraries Used
+* PyQT5 - for building App GUI
+* pandas - to store log file data and operate on it.
 
 ## Code Architecture to be followed
+The Code must be divided into the following 3 Scripts:
+* app.pyw : This script should create the object of the main UI class and run the application. This will be the entry-point of the application (It's standard to keep the Entry-Point to an application in a separate script.
+* helpers.py : This script should have the backend workings of all the functionalities provided by are application.
+* MainWindow.py : This script will have all the UI elements of the Application.
