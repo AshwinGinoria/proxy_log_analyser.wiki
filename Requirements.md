@@ -1,5 +1,8 @@
-Following are the requirements: 
-* Filter out college login portal and similar websites.
+# Introduction
+Create an application which takes a proxy log file as input, processes it and extracts useful information from it.
+
+Following are the Feature Requirements: 
+* Filter out college iitmandi login portal and similar websites.
 * Number of times a website is visited.
 * Most frequently visited website/IP address.
 * Least frequently visited website/IP address.
