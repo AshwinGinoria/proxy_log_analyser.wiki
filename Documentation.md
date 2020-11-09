@@ -6,3 +6,9 @@ Following are the doumentation for all functions present in `helpers.py`. For Do
     * filepath: path to the .log file
 * **return_value:**
     * Returns a Pandas dataframe object containing the Processed contents of the given .log file
+
+## GetTopTenClients(dataframe)
+* **args:**
+    * dataframe: log data as a dataframe
+* **return_value:**
+    * Returns a dictionary containing 10 clients wih most requests made. dict - {client IP: Number of Requests Made}.
