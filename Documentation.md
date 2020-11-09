@@ -12,3 +12,8 @@ Following are the doumentation for all functions present in `helpers.py`. For Do
     * dataframe: log data as a dataframe
 * **return_value:**
     * Returns a dictionary containing 10 clients wih most requests made. dict - {client IP: Number of Requests Made}.
+## PlotAcceptDeniedCount
+* **args**
+    * dataframe: log data as a dataframe
+* **Plot**
+    * Bar plot of All requests and Denied requests in 1 hour time interval 
