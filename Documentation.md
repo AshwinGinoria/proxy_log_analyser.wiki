@@ -24,3 +24,11 @@ Following are the doumentation for all functions present in `helpers.py`. For Do
     * Returns a tuple of the form (Most visited website,Least visited website)
 * **Plot:**
     * Bar plot of the 20 most visited websites
+
+## NumberofVisitedWebsites(start_time, end_time, dataframe)
+* **args:**
+    * start_time: enter date and time in the beginning of the interval. (For eg-"24/12/2012 23:10:22")
+    * end_time: enter date and time at the end of interval.
+    * dataframe: log data as a dataframe
+* **return_value:**
+    * Returns the count of visited websites in the given interval in the loaded dataframe.
