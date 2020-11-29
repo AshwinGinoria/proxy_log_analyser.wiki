@@ -25,13 +25,13 @@ Following are the doumentation for all functions present in `helpers.py`. For Do
 * **Plot:**
     * Bar plot of the 20 most visited websites
 
-## NumberofVisitedWebsites(start_time, end_time, dataframe)
+## GetNumberofUniqueWebsites(dataframe, start_time, end_time)
 * **args:**
-    * start_time: enter date and time in the beginning of the interval. (For eg-"24/12/2012 23:10:22")
+    * start_time: enter date and time in the beginning of the interval. (For eg-"24/12/12 23:10:22")
     * end_time: enter date and time at the end of interval.
     * dataframe: log data as a dataframe
 * **return_value:**
-    * Returns the count of visited websites in the given interval in the loaded dataframe.
+    * Returns a dictionary with key as field names and values as their respective values. The field names include time when the interval begins, when it ends, number of different clients active during the period, number of different websites visited during the interval and number of requests denied in the duration. The last 3 are calculated and returned by the function. 
 ## PeakHourForEachWebsites(dataframe)
 * **args:**
     * dataframe: log data as a dataframe
