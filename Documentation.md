@@ -1,17 +1,38 @@
 # Documentation
 Following are the doumentation for all functions present in `helpers.py`. For Documentation on UI elements visit [QT for Python](https://doc.qt.io/qtforpython/) documentation.
 
-## ReadLog(filepath)
-* **args:**
-    * filepath: path to the .log file
-* **return_value:**
-    * Returns a Pandas dataframe object containing the Processed contents of the given .log file
+## ReadLog(listFiles)
+Takes a list of filePaths, reads them one-by-one and appends them into a single dataframe. Splits Log_Tag and HTTP Code and hierarchy and hostname. Extracts Domain Name from URI as Domain Name for many different URI's can be same so it makes more sense to count aggragate data. drops unnecessary Domains having huge impact o analysis (with large number of hit counts).
 
-## GetTopTenClients(dataframe)
-* **args:**
-    * dataframe: log data as a dataframe
-* **return_value:**
-    * Returns a dictionary containing 10 clients wih most requests made. dict - {client IP: Number of Requests Made}.
+  * Return value: returns a dictionary with 
+```
+    * Domain_Name 
+    * number of times the Domain was accessed
+    * % of times the Domain was accessed
+    * What is that use of that domain
+```
+   for every Domain Being Filtered
+
+## GetTopTenClients()
+Needs no input argument as it can get all the data from `self`. It calculates the value_counts for each Client in sorted order and returns the top 50(ones with most hits) among them.
+  * Return value: returns a dictionary with 
+```
+    * Client IP address
+    * number of Hits made by that Client
+```
+   for all top Clients
+
+## GetURICategory()
+Needs no input argument as it can get all the data from `self`. It calculates the value_counts for each URI. Catrgorizes each URI then evaluates the total number of hit and unique hits for each category and returns the category-Wise Outcome
+  * Return value: returns a dictionary with 
+```
+    * Category Label
+    * Number of unique URI's in the Category
+    * Total Number of URI hits in the Category
+    * Percentage of Total number of Category URI Hits.
+```
+   for all Categories
+
 ## PlotAcceptDeniedCount
 * **args:**
     * dataframe: log data as a dataframe
