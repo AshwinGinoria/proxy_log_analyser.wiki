@@ -1,7 +1,18 @@
 # Design Documentation
 
 ## Objective
-The Application must take proxy log files as input and must make sense of the data present in it. It must analyze the data for useful information and present them to the users in easily understandable formats.
+The Application takes proxy log files as input and makes sense of the data present in it. It helps analyze the data for useful information and present them to the users in easily understandable formats.
+
+This application is based on pythons ability to read data and manage effeciently. It has an easy-to-use interface for all users.
+
+This page documents the design for better understanding of the working of the application. This document is intented for software managers, coders and testers.
+
+## References
+* [Dask Documentation](https://docs.dask.org/en/latest/dataframe.html) - 30 November 2020
+* [PyQT5 Documentation](https://doc.qt.io/qtforpython/) - 30 November 2020
+* [URL Catergorization](https://www.kaggle.com/shawon10/url-classification-dataset-dmoz) - 30 November 2020
+* [Usage Guide](https://github.com/AshwinGinoria/proxy_log_analyser/wiki/Usage) - 30 November 2020
+* [Function Documentations](https://github.com/AshwinGinoria/proxy_log_analyser/wiki/documentation) - 30 November 2020
 
 ## Input Format
 The input file consists of space separated unlabeled data in tabular form where the columns correspond to 
