@@ -16,14 +16,15 @@ This proxy log analyzer can be used for analyzing multiple files at a time. One 
 * Displays the domain names with maximum and minimum traffics both.
 * Displays the IP addresses of few topmost and few lowermost active users. 
 * Shows the most active time for each of the domains.
+* Categorize Domains into 15 different categories and show caategory wise sum.
 ## Users
 1. College Administration
 2. Data providers
 3. Ad agencies (to place suitable articles on particular platforms)
-4. Any enthusiasts person, who can have the logs.
+4. Any enthusiast, who has access to the logs.
 ## Operating Environment
 ### Hardware
-* A single PC can compute the analysis report for log files of size till 100 MB.
+* A single PC (8 GigaBytes RAM) can compute the analysis report for logs of about 3 days (~1.8 gb).
 * For larger files, one needs to scale up the environment.
 ### Software
 * PyQT5 installed.
