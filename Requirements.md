@@ -1,3 +1,10 @@
+# Introduction
+## Need and Purpose
+Proxy log analyser will function as its name suggests - get useful insights from proxy logs. The proxy logs contain a lot of data that gives information about usage of internet in a system. It can provide us patterns and also help us detect anomalies. This can help us in improving the system and detecting problems in the network. This will help in devicing efficient strategies for developing the system further.
+
+## Intended Audience
+This can be used by software engineers and designers to design computer networks. This can also be used for getting general insights about internet usage to be used in other research.
+
 # The application must be able to Perform the Following:
 
 ## Take a log file as input
