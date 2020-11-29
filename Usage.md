@@ -1,14 +1,21 @@
 ## Installation:
+* Clone the repository
+```
+git clone https://github.com/AshwinGinoria/proxy_log_analyser.git
+```
 
+* Install Python
 Here's a guide to [Python installation](https://realpython.com/installing-python)
 
-If you have pip installed, use the following commands to download PyQT5
+* Install the Requirements
 ```
-	pip install PyQt5
-	pip install PyQt5-tools
+	pip install -r requirements.txt
 ```
-Or follow [this](https://pythonbasics.org/install-pyqt).
 
+* Extract model.tar.gz
+```
+tar -xf model.tar.xz
+```
 
 **References:**
 
