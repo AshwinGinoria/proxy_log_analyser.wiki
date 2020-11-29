@@ -5,21 +5,29 @@ Proxy log analyser will function as its name suggests - get useful insights from
 ## Intended Audience
 This can be used by software engineers and designers to design computer networks. This can also be used for getting general insights about internet usage to be used in other research.
 
-# The application must be able to Perform the Following:
-
-## Take a log file as input
-The application should have a take input file button which allows user to select the input log file/files through a file explorer and displays it's analysis on the GUI.
-
-## Extracts information and performs the following analysis:
-###  Filter out college iitmandi login portal and similar websites:
-The web searches related to college login portals and college websites should be removed, so as to understand the trends in web surfing more accurately.
-### Verdict to a particular web request:
-There may be some graphical(bar graph) representation for the accepted and denied search requests.
-### Traffic rates on particular domains:
-Should show the domain names with maximum and minimum traffics both.
-### Most and least active users:
-Should find the IP addresses of topmost and lowermost active users. 
-### Frequency of requests for each domains
-### Most and Least traffic time for the server
-Should show the trends for requests traffic on the server at different times.
-### Traffic on server in between a particular interval
+# Descriptions
+## Features and Functions
+### Features
+This proxy log analyzer can be used for analyzing multiple files at a time. One can check the overview report of the log files and can get the detailed report. The UI is designed such that, it does not require any technical knowledge in order to run the app.
+### Functions
+* Can take multiple log files as input
+* Filter out college iitmandi login portal and similar websites:
+* Plots bar graph to represent the accepted and denied search requests.
+* Displays the domain names with maximum and minimum traffics both.
+* Displays the IP addresses of few topmost and few lowermost active users. 
+* Shows the most active time for each of the domains.
+## Users
+1. College Administration
+2. Data providers
+3. Ad agencies (to place suitable articles on particular platforms)
+4. Any enthusiasts person, who can have the logs.
+## Operating Environment
+### Hardware
+* A single PC can compute the analysis report for log files of size till 100 MB.
+* For larger files, one needs to scale up the environment.
+### Software
+* PyQT5 installed.
+* Python 3.6 or above.
+* Both Linux and windows are suitable.
+# Specific Requirements
+* The input log files will be a text file in a tabular format (space separated ordered columns).
