@@ -13,15 +13,28 @@ This page documents the design for better understanding of the working of the ap
 * [URL Catergorization](https://www.kaggle.com/shawon10/url-classification-dataset-dmoz) - 30 November 2020
 * [Usage Guide](https://github.com/AshwinGinoria/proxy_log_analyser/wiki/Usage) - 30 November 2020
 * [Function Documentations](https://github.com/AshwinGinoria/proxy_log_analyser/wiki/documentation) - 30 November 2020
-* [Proxy Log Details](http://www.cs.ovgu.de/~elkner/proxy/Squid/accesslog.shtml) - 30 November 2020
+* [Proxy Log Field Details](http://www.cs.ovgu.de/~elkner/proxy/Squid/accesslog.shtml) - 30 November 2020
 
 # Detailed Design
 
 ### Code Architecture
-The Code must be divided into the following 3 Scripts:
-* app.pyw : This script should create the object of the main UI class and run the application. This will be the entry-point of the application (It's standard to keep the Entry-Point to an application in a separate script.
-* helpers.py : This script should have the backend workings of all the functionalities provided by are application.
-* MainWindow.py : This script will have all the UI elements of the Application.
+The code follows a simplle SDK architecture. The Code must be divided into the following 3 Scripts the details of which are described bellow:
+* app.pyw :This script should create the object of the main UI class and run the application. This will be the entry-point of the application (It's standard to keep the Entry-Point to an application in a separate script).
+* helpers.py : This script contains the backend workings of all the functionalities provided by are application. This is the SDK part where all the logical work is being done. In this file we've defined a `Helpers` class where there is a function corresponding to each Functionality provided by the app, Each function here has been described in detail in our documentation wiki. Since we are working with large files we can't keep storing information in the RAM therefore there is limited scope for data sharing within the app but the Class Implementation makes Inter-functional data/information sharing easier and secure for future improvements.
+* MainWindow.py : This script will have all the UI elements of the Application. It Independently handles how is the user going to see the data sent by helper functions. This is the layer user interacts with directly. It decides when to call a helper function as per the user input but it can not interfere with how the function works. Once the function returns some data it displays it to the user in a display window provided in the UI. The UI can display the data in 2 ways 
+    * Plot Graph: Here the user sends the axesSubplot to the helper function where the function plots the respective graph and then the MainWindow displays it.
+    * Display Dict: Here the helper function returns the data to be displayed as a python dictionary following the format given below:
+```
+displayData = {
+    'labels': ['a', 'b', 'c'],
+    'values': [
+        [a1, b1, c1], 
+        [a2, b2, c2], 
+        [a3, b3, c3], 
+        [a4, b4, c4]
+    ]
+}
+```
 
 ### Technologies used
 The Language of the project must be python3.
