@@ -45,7 +45,16 @@ The Main Language of the project is python3 as it is the most versatile language
 * logging - for better log standards
 * sklearn - for URI Categorization
 
-### Input Format
+### Files
+#### model.tar.gz
+This is the compressed file of model.pkl which is required by the application to load the model which is being used for URI Categorization. 
+It is dumped using joblib library in python. It was trained on data provided by [kaggle](https://www.kaggle.com/shawon10/url-classification-dataset-dmoz) using sklearn.model_selection.RandomSearchCV and sklearn.pipeline.Pipeline. It has an accuracy of 96% on Train Data and 88% on test Data. 
+
+Test Accuracy report
+
+![Test Data Accuracy Report](https://github.com/AshwinGinoria/proxy_log_analyser/blob/main/imgs/TestAccuracyReport.png)
+
+#### Input Log File
 The input log files consists of space separated unlabeled data in tabular form where the columns correspond to 
 1. Timestamp: The time when the request is completed (socket closed). The format is "Unix time" (seconds since Jan 1, 1970) with millisecond resolution.
 2. Elapsed Time (ms): The elapsed time of the request, in milliseconds. This is the time between the accept() and close() of the client socket.
@@ -69,15 +78,14 @@ On a Mid-Range Hardware having 8gb RAM and Intel i5 8th gen processor:
       * 
       *  
 
-
 ### Coding Standards
 1. It is very important for that the code follows a consistent formatting throughout as inconsistency causes confusion among team-mate, hence code must follow the pep8 code formatting. You can Use the [black](https://pypi.org/project/flake8-black/) formatter for easier formatting.
 2. The following points must be followed when naming Variables, Classes and functions
- * All naming should be meaningful and should convey the purpose of the Variable/Class/Function.
- * Variable Names should be in camelCase.
- * Classes and functions should be in PascalCase. 
- * All function Names should begin with a verb.
+   * All naming should be meaningful and should convey the purpose of the Variable/Class/Function.
+   * Variable Names should be in camelCase.
+   * Classes and functions should be in PascalCase. 
+   * All function Names should begin with a verb.
 3. Use logging levels properly.
- * level `info` should be used whenever you enter a function
- * level `debug` should be used when checking the progress within a function.
- * level `warn` should be used whenever there may be some potential harmful situations
+   * level `info` should be used whenever you enter a function
+   * level `debug` should be used when checking the progress within a function.
+   * level `warn` should be used whenever there may be some potential harmful situations
