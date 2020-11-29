@@ -32,3 +32,8 @@ Following are the doumentation for all functions present in `helpers.py`. For Do
     * dataframe: log data as a dataframe
 * **return_value:**
     * Returns the count of visited websites in the given interval in the loaded dataframe.
+## PeakHourForEachWebsites(dataframe)
+* **args:**
+    * dataframe: log data as a dataframe
+* **return_value:**
+    * Returns a dictionary with key as the domain name, mapped with the tuple [MostActiveHour,Frequency]. The first entry of the tuple is Most active hour for the domain and the last entry is the number of times the domain is searched in that hour.
