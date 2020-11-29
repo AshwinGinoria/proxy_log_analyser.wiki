@@ -1,17 +1,18 @@
-# Introduction
-Create an application which takes a proxy log file as input, processes it and extracts useful information from it.
+# The application must be able to Perform the Following:
 
-## Feature Requirements:
-* Filter out college iitmandi login portal and similar websites.
-* Display a summary of the logs, it should contain the following Results:
-  * Total Number of Requests Made
-  * Number of Requests that were Denied
-  * Most frequently visited website/IP address
-  * Least frequently visited website/IP address
-  * Total Number of Different Domains that were accessed
-  * Total Number of bytes Transferred
-* Number of times a website is visited: take a domain Name as input and display the number of requests made to the domain
-* Display 10 clients IP who made the most requests.
-* Time interval for maximum/minimum traffic on the server: Takes Start Time and End Time as Input and Displays the Interval Specific Summary.
-* Count of websites visited in a given time interval.
-* Hourly analysis of Traffic
+## Take a log file as input
+The application should have a take input file button which allows user to select the input log file/files through a file explorer and displays it's analysis on the GUI.
+
+## Extracts information and performs the following analysis:
+###  Filter out college iitmandi login portal and similar websites:
+The web searches related to college login portals and college websites should be removed, so as to understand the trends in web surfing more accurately.
+### Verdict to a particular web request:
+There may be some graphical(bar graph) representation for the accepted and denied search requests.
+### Traffic rates on particular domains:
+Should show the domain names with maximum and minimum traffics both.
+### Most and least active users:
+Should find the IP addresses of topmost and lowermost active users. 
+### Frequency of requests for each domains
+### Most and Least traffic time for the server
+Should show the trends for requests traffic on the server at different times.
+### Traffic on server in between a particular interval
