@@ -61,13 +61,13 @@ The input log files consists of space separated unlabeled data in tabular form w
 in the specified order.
 
 ### Performance
-On a Mid-Range Hardware using Linux and having 8gb RAM and Intel i5 8th gen processor:
-    * Without GPU
+On a Mid-Range Hardware having 8gb RAM and Intel i5 8th gen processor:
+  * Ubuntu
       * logs for 24 hrs (~600mb): Most functionality Within the app took about 1-3 mins to execute
       * logs for 1 hr (~25mb): Each functionality Within the app took about 3-6 seconds to execute. except for Categorization which took 72 seconds to execute.
-    * With GPU
+  * Windows
       * 
-      * logs for 1 hr (~25mb): Each functionality Within the app took about 2-4 seconds to execute. except for Categorization which took 62 
+      *  
 
 
 ### Coding Standards
