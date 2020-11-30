@@ -75,8 +75,8 @@ On a Mid-Range Hardware having 8gb RAM and Intel i5 8th gen processor:
       * logs for 24 hrs (~600mb): Most functionality Within the app took about 1-3 mins to execute
       * logs for 1 hr (~25mb): Each functionality Within the app took about 3-6 seconds to execute. except for Categorization which took 72 seconds to execute.
   * Windows
-      * 
-      *  
+      * logs for 24 hrs (~600mb): Most functionality Within the app took about 5-8 mins to execute
+      * logs for 1 hr (~25mb): Each functionality Within the app took about 10-15 seconds to execute. except for Categorization which took 90 seconds to  
 
 ### Coding Standards
 1. It is very important for that the code follows a consistent formatting throughout as inconsistency causes confusion among team-mate, hence code must follow the pep8 code formatting. You can Use the [black](https://pypi.org/project/flake8-black/) formatter for easier formatting.
