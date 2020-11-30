@@ -35,7 +35,7 @@ Needs no input argument as it can get all the data from `self`. It calculates th
 
 ## PlotAcceptDeniedCount()
 The function takes an axes argument on which plot is to be created. Bar plot of All requests(blue bar) and Denied requests(red bar) in 1-hour time interval(time is on the x-axis and in 24 hr format) is created on the axes.
-**return:** returns the axes after creating a bar plot on it.
+* **return:** returns the axes after creating a bar plot on it.
 
 ## CountWebsite()
 The function doesn't take any arguments or return objects.
