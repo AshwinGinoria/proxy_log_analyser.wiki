@@ -33,18 +33,16 @@ Needs no input argument as it can get all the data from `self`. It calculates th
 ```
    for all Categories
 
-## PlotAcceptDeniedCount
-* **args:**
-    * dataframe: log data as a dataframe
+## PlotAcceptDeniedCount()
+The function doesn't take any arguments or return objects.
 * **Plot:**
     * Bar plot of All requests and Denied requests in 1 hour time interval 
-## CountWebsite(dataframe)
-* **args:**
-    * dataframe: log data as a dataframe
-* **return_value:**
-    * Returns a tuple of the form (Most visited website,Least visited website)
+
+## CountWebsite()
+The function doesn't take any arguments or return objects.
 * **Plot:**
-    * Bar plot of the 20 most visited websites
+    * It uses the dataframe object of the class to plot a bar graph of the 20 most visited websites.
+
 
 ## GetNumberofUniqueWebsites(dataframe, start_time, end_time)
 * **args:**
@@ -63,3 +61,8 @@ This functions gets the data from self. Filter the domain names and correspondin
     * Number of times the domain was accessed in the most active hour
 ```
    for every Domain Being Filtered
+
+## PlotHttpCode
+The function doesn't take any argument or return objects.
+* **Plot:**
+    * It uses the dataframe object of the class to plot a bar graph of various HTTP status response.
