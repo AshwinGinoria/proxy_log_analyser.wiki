@@ -62,7 +62,7 @@ This functions gets the data from self. Filter the domain names and correspondin
 ```
    for every Domain Being Filtered
 
-## PlotHttpCode
+## PlotHttpCode()
 The function doesn't take any argument or return objects.
 * **Plot:**
     * It uses the dataframe object of the class to plot a bar graph of various HTTP status response.
