@@ -38,9 +38,12 @@ The function takes an axes argument on which plot is to be created. Bar plot of 
 * **return:** returns the axes after creating a bar plot on it.
 
 ## CountWebsite()
-The function doesn't take any arguments or return objects.
+* **args:**
+    * The function takes an axes argument on which plot is to be created.
 * **Plot:**
     * It uses the dataframe object of the class to plot a bar graph of the 20 most visited websites.
+* **return:** 
+    * returns the axes after creating a bar plot on it.
 
 
 ## GetNumberofUniqueWebsites(dataframe, start_time, end_time)
@@ -62,6 +65,9 @@ This function gets the data from self. Filter the domain names and corresponding
    for every Domain Being Filtered
 
 ## PlotHttpCode()
-The function doesn't take any argument or return objects.
+* **args:**
+    * The function takes an axes argument on which plot is to be created.
 * **Plot:**
     * It uses the dataframe object of the class to plot a bar graph of various HTTP status response.
+* **return:** 
+    * returns the axes after creating a bar plot on it.
