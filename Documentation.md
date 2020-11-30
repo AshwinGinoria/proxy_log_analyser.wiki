@@ -53,8 +53,13 @@ Needs no input argument as it can get all the data from `self`. It calculates th
     * dataframe: log data as a dataframe
 * **return_value:**
     * Returns a dictionary with key as field names and values as their respective values. The field names include time when the interval begins, when it ends, number of different clients active during the period, number of different websites visited during the interval and number of requests denied in the duration. The last 3 are calculated and returned by the function. 
-## PeakHourForEachWebsites(dataframe)
-* **args:**
-    * dataframe: log data as a dataframe
-* **return_value:**
-    * Returns a dictionary with key as the domain name, mapped with the tuple [MostActiveHour,Frequency]. The first entry of the tuple is Most active hour for the domain and the last entry is the number of times the domain is searched in that hour.
+## PeakHourForEachWebsites()
+This functions gets the data from self. Filter the domain names and corresponding time stamps from the self dataframe. Each of the domain names are mapped to the frequencies of visit for each hour. With the help of this map, a new map is created which is returned as output.
+
+* Return value: returns a dictionary with 
+```
+    * Domain_Name 
+    * Most active hour for that domain
+    * Number of times the domain was accessed in the most active hour
+```
+   for every Domain Being Filtered
